@@ -169,6 +169,15 @@ Frontend ──► API / Authentication
 
 | Issuer | Course | |
 |---|---|---|
+| Google | **Google AI Professional Certificate** | [Verify ›](https://www.coursera.org/account/accomplishments/specialization/60MO3SLMX3IA) |
+| Google | AI Fundamentals | [Verify ›](https://www.coursera.org/account/accomplishments/records/OFC0A295APE2) |
+| Google | AI for Brainstorming and Planning | [Verify ›](https://www.coursera.org/account/accomplishments/records/E1RESOEE1PI3) |
+| Google | AI for Research and Insights | [Verify ›](https://www.coursera.org/account/accomplishments/records/7FUS16VNX172) |
+| Google | AI for Writing and Communicating | [Verify ›](https://www.coursera.org/account/accomplishments/records/UZEGB6IJ5ISZ) |
+| Google | AI for Content Creation | [Verify ›](https://www.coursera.org/account/accomplishments/records/ROI0XH5WLC1Z) |
+| Google | AI for Data Analysis | [Verify ›](https://www.coursera.org/account/accomplishments/records/G0NAA1JWDJWS) |
+| Google | AI for App Building | [Verify ›](https://www.coursera.org/account/accomplishments/records/5LSJFTANO8TB) |
+| Google | AI for App Deployment | [Verify ›](https://www.coursera.org/account/accomplishments/records/WVX0FFDF3E8P) |
 | Anthropic | Model Context Protocol: Advanced Topics | [Verify ›](https://verify.skilljar.com/c/m3go3ku6b7vt) |
 | Anthropic | Model Context Protocol (MCP) | [Verify ›](https://verify.skilljar.com/c/hrtfxcp6z7e2) |
 | Anthropic | AI Fluency: Framework & Foundations | [Verify ›](https://verify.skilljar.com/c/va29dpe3nrs2) |
