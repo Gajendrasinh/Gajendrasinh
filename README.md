@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://gajendrasinh.github.io/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gajendrasinh/gajendrasinh.github.io/main/docs/readme/hero-dark.svg">
-    <img src="https://raw.githubusercontent.com/Gajendrasinh/gajendrasinh.github.io/main/docs/readme/hero-light.svg" alt="Gajendrasinh Zala, Full Stack and AI Engineer in Singapore. Open to new roles. Open the portfolio." width="100%">
+    <img src="https://raw.githubusercontent.com/Gajendrasinh/gajendrasinh.github.io/main/docs/readme/hero-light.svg" alt="Gajendrasinh Zala, Senior AI Application Engineer in Singapore. Open to new roles. Open the portfolio." width="100%">
   </picture></a>
 </p>
 
@@ -14,16 +14,16 @@
 
 <p align="center">
   <sub>Platforms delivered for</sub><br>
-  <b>Avanade (Client: MAS) &nbsp;·&nbsp; OCBC Bank &nbsp;·&nbsp; Visa &nbsp;·&nbsp; Toshiba Global Commerce &nbsp;·&nbsp; DHL</b>
+  <b>Rhino Partners (Client: JTC Corporation) &nbsp;·&nbsp; Avanade (Client: MAS) &nbsp;·&nbsp; OCBC Bank &nbsp;·&nbsp; Visa &nbsp;·&nbsp; Toshiba Global Commerce &nbsp;·&nbsp; DHL</b>
 </p>
 
 ---
 
 ## 👋 Hi, I'm Gajendrasinh Zala
 
-I build the systems regulated businesses run on: **Java and Spring Boot microservices**, event-driven with **Kafka**, with **React.js and Angular** front ends. In 12+ years I've shipped them for Avanade (Client: MAS), OCBC, Visa, Toshiba and DHL.
+I build the systems regulated businesses run on: **Java and Spring Boot microservices**, event-driven with **Kafka**, with **React.js and Angular** front ends. In 12+ years I've shipped them for Rhino Partners (Client: JTC Corporation), Avanade (Client: MAS), OCBC, Visa, Toshiba and DHL.
 
-In my current role at **Avanade (Client: MAS)** I put generative AI into production: a **RAG chatbot** on OpenAI embeddings and pgvector for a financial platform. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.
+I'm a **Senior AI Application Engineer at Rhino Partners (Client: JTC Corporation)**, where I design and deliver production AI applications: chatbots, knowledge assistants, **RAG** and **agentic workflows** on Azure OpenAI, Azure AI Foundry and Azure AI Search. Before that, at Avanade (Client: MAS), I put a **RAG chatbot** into production on OpenAI embeddings and pgvector. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.
 
 🟢 **Open to new roles** in Singapore: permanent positions as a **Full Stack Engineer, AI Engineer or Technical Lead**.
 
@@ -31,12 +31,13 @@ In my current role at **Avanade (Client: MAS)** I put generative AI into product
 <tr><th align="left">What you can hire me for</th><th align="left">Quick facts</th></tr>
 <tr><td valign="top" width="58%">
 <p>☕ <b>Full stack engineer</b><br>Java, Spring Boot, microservices and Kafka on the back end, React.js and Angular on the front end, running on AWS.</p>
-<p>🤖 <b>AI engineer</b><br>RAG, embeddings, vector search and LLM APIs in production, plus MCP servers for AI agents.</p>
+<p>🤖 <b>AI engineer</b><br>Production AI applications: RAG, embeddings, vector search, agents and LLM APIs on Azure OpenAI and OpenAI, plus MCP servers for AI agents.</p>
 <p>🧭 <b>Technical lead</b><br>I led a six-service SAP integration from proof of concept to production.</p>
 </td><td valign="top">
 <table>
 <tr><td>Based in</td><td><b>Singapore</b></td></tr>
-<tr><td>Currently</td><td><b>Avanade Asia Pte Ltd (Client: MAS)</b></td></tr>
+<tr><td>Role</td><td><b>Senior AI Application Engineer</b></td></tr>
+<tr><td>Currently</td><td><b>Rhino Partners Pte Ltd (Client: JTC Corporation)</b></td></tr>
 <tr><td>Experience</td><td><b>12+ years, since 2014</b></td></tr>
 <tr><td>Looking for</td><td><b>Permanent role</b></td></tr>
 <tr><td>Work pass</td><td><b>Employment Pass</b></td></tr>
@@ -101,6 +102,7 @@ Frontend ──► API / Authentication
 
 | Year | Role | Company |
 |---|---|---|
+| **2026** | Senior AI Application Engineer | Rhino Partners Pte Ltd (Client: JTC Corporation) |
 | **2025** | Senior Full Stack Developer & AI Engineer | Avanade Asia Pte Ltd (Client: MAS) |
 | **2024** | Senior Full Stack Developer | Toshiba Global Commerce, via DNA Infotech |
 | **2023** | Senior Full Stack Developer | OCBC Bank |
@@ -134,7 +136,10 @@ Frontend ──► API / Authentication
 ![Anthropic](https://img.shields.io/badge/Anthropic%20API-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG%20%2B%20pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure AI Search](https://img.shields.io/badge/Azure%20AI%20Search-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Semantic Kernel](https://img.shields.io/badge/Semantic%20Kernel-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 **Cloud and DevOps**<br>
