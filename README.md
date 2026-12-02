@@ -62,6 +62,8 @@ I'm a **Senior AI Application Engineer at Rhino Partners (Client: JTC Corporatio
 
 | | Project | What I built | Result |
 |---|---|---|---|
+| 🧠 | **[FFI Knowledge Hub](https://knowledgehub.ffi.sg/)**<br><sub>Avanade (Client: Monetary Authority of Singapore) · Generative AI</sub> | The next generation of PathFin.ai: a new design, directories of solution and training providers, use cases, case studies, community activities and a newsletter, with a RAG chatbot grounded in the hub's content. | Live for Singapore's financial sector |
+| 🌐 | **[Future of Finance Institute website](https://ffi.sg/)**<br><sub>Avanade (Client: Monetary Authority of Singapore) · Corporate website</sub> | The public website of MAS's Future of Finance Institute: its mission, four pillars, initiatives, ecosystem and partners. | Live at ffi.sg |
 | 🤖 | **[PathFin.ai](https://pathfin.ai/)**<br><sub>Avanade (Client: Monetary Authority of Singapore) · Generative AI</sub> | Architected the platform end to end: a RAG chatbot on OpenAI embeddings and pgvector, a React front end and a serverless AWS backend in Python and Django. | ~60% faster deployments, ~40% lower infrastructure cost |
 | 🪙 | **CBDC Platform**<br><sub>Avanade (Client: Monetary Authority of Singapore) · Digital currency</sub> | Two portals on React and NestJS, upgradeable ERC-20 smart contracts in Solidity and a private Hyperledger Besu network. | ~99% security audit compliance |
 | 🏭 | **SAP Integration & Fuel Management**<br><sub>Toshiba Global Commerce · Technical Lead</sub> | Took it from proof of concept to production: six Java and Spring Boot microservices plus a React operations portal. | ~1M records processed reliably |
