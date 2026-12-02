@@ -14,16 +14,16 @@
 
 <p align="center">
   <sub>Platforms delivered for</sub><br>
-  <b>Rhino Partners (Client: JTC Corporation) &nbsp;·&nbsp; Avanade (Client: MAS) &nbsp;·&nbsp; OCBC Bank &nbsp;·&nbsp; Visa &nbsp;·&nbsp; Toshiba Global Commerce &nbsp;·&nbsp; DHL</b>
+  <b>Rhino Partners (Client: JTC Corporation) &nbsp;·&nbsp; Avanade (Client: Monetary Authority of Singapore) &nbsp;·&nbsp; OCBC Bank &nbsp;·&nbsp; Visa &nbsp;·&nbsp; Toshiba Global Commerce &nbsp;·&nbsp; DHL</b>
 </p>
 
 ---
 
 ## 👋 Hi, I'm Gajendrasinh Zala
 
-I build the systems regulated businesses run on: **Java and Spring Boot microservices**, event-driven with **Kafka**, with **React.js and Angular** front ends. In 12+ years I've shipped them for Rhino Partners (Client: JTC Corporation), Avanade (Client: MAS), OCBC, Visa, Toshiba and DHL.
+I build the systems regulated businesses run on: **Java and Spring Boot microservices**, event-driven with **Kafka**, with **React.js and Angular** front ends. In 12+ years I've shipped them for Rhino Partners (Client: JTC Corporation), Avanade (Client: Monetary Authority of Singapore), OCBC, Visa, Toshiba and DHL.
 
-I'm a **Senior AI Application Engineer at Rhino Partners (Client: JTC Corporation)**, where I design and deliver production AI applications: chatbots, knowledge assistants, **RAG** and **agentic workflows** on Azure OpenAI, Azure AI Foundry and Azure AI Search. Before that, at Avanade (Client: MAS), I put a **RAG chatbot** into production on OpenAI embeddings and pgvector. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.
+I'm a **Senior AI Application Engineer at Rhino Partners (Client: JTC Corporation)**, where I design and deliver production AI applications: chatbots, knowledge assistants, **RAG** and **agentic workflows** on Azure OpenAI, Azure AI Foundry and Azure AI Search. Before that, at Avanade (Client: Monetary Authority of Singapore), I put a **RAG chatbot** into production on OpenAI embeddings and pgvector. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.
 
 🟢 **Open to new roles** in Singapore: permanent positions as a **Full Stack Engineer, AI Engineer or Technical Lead**.
 
@@ -62,8 +62,8 @@ I'm a **Senior AI Application Engineer at Rhino Partners (Client: JTC Corporatio
 
 | | Project | What I built | Result |
 |---|---|---|---|
-| 🤖 | **[PathFin.ai](https://pathfin.ai/)**<br><sub>Avanade (Client: MAS) · Generative AI</sub> | Architected the platform end to end: a RAG chatbot on OpenAI embeddings and pgvector, a React front end and a serverless AWS backend in Python and Django. | ~60% faster deployments, ~40% lower infrastructure cost |
-| 🪙 | **CBDC Platform**<br><sub>Avanade (Client: MAS) · Digital currency</sub> | Two portals on React and NestJS, upgradeable ERC-20 smart contracts in Solidity and a private Hyperledger Besu network. | ~99% security audit compliance |
+| 🤖 | **[PathFin.ai](https://pathfin.ai/)**<br><sub>Avanade (Client: Monetary Authority of Singapore) · Generative AI</sub> | Architected the platform end to end: a RAG chatbot on OpenAI embeddings and pgvector, a React front end and a serverless AWS backend in Python and Django. | ~60% faster deployments, ~40% lower infrastructure cost |
+| 🪙 | **CBDC Platform**<br><sub>Avanade (Client: Monetary Authority of Singapore) · Digital currency</sub> | Two portals on React and NestJS, upgradeable ERC-20 smart contracts in Solidity and a private Hyperledger Besu network. | ~99% security audit compliance |
 | 🏭 | **SAP Integration & Fuel Management**<br><sub>Toshiba Global Commerce · Technical Lead</sub> | Took it from proof of concept to production: six Java and Spring Boot microservices plus a React operations portal. | ~1M records processed reliably |
 | 🏦 | **Corporate Loan Approval**<br><sub>OCBC Bank · Banking</sub> | Two Spring Boot microservices, two React micro-frontends and Kafka integration with downstream banking systems. | Delivered end to end in 6 months |
 | 💳 | **Payments Platform**<br><sub>Visa Worldwide · Payments</sub> | Microservices and GraphQL APIs on Spring Boot and AWS, with automated releases across Jenkins and Azure DevOps. | 20% higher API throughput |
@@ -103,7 +103,7 @@ Frontend ──► API / Authentication
 | Year | Role | Company |
 |---|---|---|
 | **2026** | Senior AI Application Engineer | Rhino Partners Pte Ltd (Client: JTC Corporation) |
-| **2025** | Senior Full Stack Developer & AI Engineer | Avanade Asia Pte Ltd (Client: MAS) |
+| **2025** | Senior Full Stack Developer & AI Engineer | Avanade Asia Pte Ltd (Client: Monetary Authority of Singapore) |
 | **2024** | Senior Full Stack Developer | Toshiba Global Commerce, via DNA Infotech |
 | **2023** | Senior Full Stack Developer | OCBC Bank |
 | **2022** | Senior Software Engineer | Visa Worldwide, via NTT Singapore |
